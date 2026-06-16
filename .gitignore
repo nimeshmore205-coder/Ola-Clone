@@ -1,0 +1,15 @@
+# Dependency directories
+**/node_modules/
+**/.expo/
+**/dist/
+**/web-build/
+
+# Python virtual environments & caches
+**/.venv/
+**/venv/
+**/__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
